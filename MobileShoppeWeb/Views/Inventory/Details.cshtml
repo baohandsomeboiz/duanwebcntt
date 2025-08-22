@@ -1,0 +1,62 @@
+﻿@model MobileShoppeWeb.Models.ViewModels.InventoryDetailsVM
+
+@{
+    ViewData["Title"] = "Chi tiết mẫu: " + Model.Model.ModelNum;
+}
+
+<h2 class="mb-3">@ViewData["Title"]</h2>
+
+<div class="card mb-3">
+    <div class="card-body">
+        <dl class="row">
+            <dt class="col-sm-3">Mẫu</dt>
+            <dd class="col-sm-9">@Model.Model.ModelNum</dd>
+
+            <dt class="col-sm-3">Công ty</dt>
+            <dd class="col-sm-9">@Model.Model.Company?.CompName</dd>
+
+            <dt class="col-sm-3">Số lượng tồn (ghi nhận)</dt>
+            <dd class="col-sm-9">@Model.Model.AvailableQty</dd>
+
+            <dt class="col-sm-3">Số máy hiện có</dt>
+            <dd class="col-sm-9">@Model.Mobiles.Count</dd>
+        </dl>
+    </div>
+</div>
+
+@if (Model.Mobiles == null || !Model.Mobiles.Any())
+{
+    <div class="alert alert-info">Chưa có điện thoại nào (IMEI) cho mẫu này.</div>
+}
+else
+{
+    <table class="table table-striped align-middle">
+        <thead>
+            <tr>
+                <th style="width:1%">#</th>
+                <th>IMEI</th>
+                <th>Tình trạng</th>
+                <th>Bảo hành (tháng)</th>
+                <th>Giá bán</th>
+            </tr>
+        </thead>
+        <tbody>
+            @{
+                var i = 0;
+            }
+            @foreach (var p in Model.Mobiles)
+            {
+                i++;
+                <tr>
+                    <td>@i</td>
+                    <td>@p.IMEI</td>
+                    <td>@p.Status</td>
+                    <td>@p.Warranty</td>
+                    <td>@string.Format("{0:N0}", p.Price)</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+
+<a asp-action="Index" class="btn btn-secondary">Quay lại danh sách</a>

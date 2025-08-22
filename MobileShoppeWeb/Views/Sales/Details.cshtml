@@ -1,0 +1,19 @@
+﻿@model MobileShoppeWeb.Models.Sale
+@{
+    ViewData["Title"] = "Chi tiết bán hàng";
+}
+<h2>@ViewData["Title"]</h2>
+
+<div class="card">
+    <div class="card-body">
+        <p><b>Ngày bán:</b> @Model.Date</p>
+        <p><b>Khách hàng:</b> @Model.Customer.FullName (@Model.Customer.Phone)</p>
+        <p><b>IMEI:</b> @Model.Mobile.IMEI</p>
+        <p><b>Model:</b> @Model.Mobile.MobileModel.ModelNum - @Model.Mobile.MobileModel.Company?.CompName</p>
+        <p><b>Giá bán:</b> @string.Format("{0:N0}", Model.Price) đ</p>
+    </div>
+</div>
+
+<div class="mt-3">
+    <a asp-action="Index" class="btn btn-secondary">Danh sách bán hàng</a>
+</div>

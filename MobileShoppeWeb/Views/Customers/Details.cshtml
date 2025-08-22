@@ -1,0 +1,41 @@
+﻿@model MobileShoppeWeb.Models.ViewModels.CustomerDetailsViewModel
+
+@{
+    ViewData["Title"] = "Chi tiết khách hàng";
+}
+
+<h2>Chi tiết khách hàng</h2>
+
+<div class="card mb-4">
+    <div class="card-body">
+        <h4>@Model.FullName</h4>
+        <p><b>Email:</b> @Model.Email</p>
+        <p><b>Địa chỉ:</b> @Model.Address</p>
+        <p><b>Ngày tạo:</b> @Model.CreatedDate.ToString("dd/MM/yyyy")</p>
+    </div>
+</div>
+
+<h4>Danh sách điện thoại đã mua</h4>
+<table class="table table-bordered">
+    <thead class="table-dark">
+        <tr>
+            <th>Mã hóa đơn</th>
+            <th>IMEI</th>
+            <th>Giá</th>
+            <th>Ngày mua</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var sale in Model.Sales)
+        {
+            <tr>
+                <td>@sale.SaleID</td>
+                <td>@sale.IMEI</td>
+                <td>@string.Format("{0:N0} đ", sale.Price)</td>
+                <td>@sale.Date.ToString("dd/MM/yyyy")</td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+<a asp-action="Index" class="btn btn-secondary">Quay lại</a>

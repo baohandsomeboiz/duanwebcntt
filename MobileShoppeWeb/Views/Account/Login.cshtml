@@ -1,0 +1,50 @@
+﻿@model MobileShoppeWeb.Models.ViewModels.LoginVM
+@{
+    ViewData["Title"] = "Đăng nhập";
+    var returnUrl = (string?)ViewData["ReturnUrl"] ?? Context.Request.Query["ReturnUrl"].ToString();
+}
+<div class="row justify-content-center">
+    <div class="col-md-4">
+        <div class="card shadow-sm mt-4">
+            <div class="card-body">
+                <h3 class="card-title mb-3 text-center">@ViewData["Title"]</h3>
+
+                @* Thông báo lỗi tổng quát (nếu có) *@
+                @if (TempData["Error"] is string err && !string.IsNullOrWhiteSpace(err))
+                {
+                    <div class="alert alert-danger">@err</div>
+                }
+
+                <form asp-controller="Account" asp-action="Login" method="post" autocomplete="off">
+                    @Html.AntiForgeryToken()
+
+                    <div asp-validation-summary="All" class="text-danger"></div>
+
+                    <div class="mb-3">
+                        <label asp-for="Username" class="form-label">Tên đăng nhập</label>
+                        <input asp-for="Username" class="form-control" autofocus />
+                        <span asp-validation-for="Username" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-3">
+                        <label asp-for="Password" class="form-label">Mật khẩu</label>
+                        <input asp-for="Password" class="form-control" type="password" />
+                        <span asp-validation-for="Password" class="text-danger"></span>
+                    </div>
+
+                    @* Trả về trang cũ sau khi đăng nhập (nếu có) *@
+                    @if (!string.IsNullOrWhiteSpace(returnUrl))
+                    {
+                        <input type="hidden" name="returnUrl" value="@returnUrl" />
+                    }
+
+                    <button class="btn btn-primary w-100">Đăng nhập</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

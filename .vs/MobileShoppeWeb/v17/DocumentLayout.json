@@ -1,0 +1,1017 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|c:\\users\\tonth\\onedrive\\m\u00E1y t\u00EDnh\\c# winform\\mobileshoppeweb\\mobileshoppeweb\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|solutionrelative:mobileshoppeweb\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|c:\\users\\tonth\\onedrive\\m\u00E1y t\u00EDnh\\c# winform\\mobileshoppeweb\\mobileshoppeweb\\controllers\\customerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|solutionrelative:mobileshoppeweb\\controllers\\customerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|c:\\users\\tonth\\onedrive\\m\u00E1y t\u00EDnh\\c# winform\\mobileshoppeweb\\mobileshoppeweb\\views\\customers\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|solutionrelative:mobileshoppeweb\\views\\customers\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|c:\\users\\tonth\\onedrive\\m\u00E1y t\u00EDnh\\c# winform\\mobileshoppeweb\\mobileshoppeweb\\views\\customers\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|solutionrelative:mobileshoppeweb\\views\\customers\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|c:\\users\\tonth\\onedrive\\m\u00E1y t\u00EDnh\\c# winform\\mobileshoppeweb\\mobileshoppeweb\\models\\viewmodels\\customerviewmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|solutionrelative:mobileshoppeweb\\models\\viewmodels\\customerviewmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|c:\\users\\tonth\\onedrive\\m\u00E1y t\u00EDnh\\c# winform\\mobileshoppeweb\\mobileshoppeweb\\models\\mobile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|solutionrelative:mobileshoppeweb\\models\\mobile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|c:\\users\\tonth\\onedrive\\m\u00E1y t\u00EDnh\\c# winform\\mobileshoppeweb\\mobileshoppeweb\\models\\mobilemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|solutionrelative:mobileshoppeweb\\models\\mobilemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|c:\\users\\tonth\\onedrive\\m\u00E1y t\u00EDnh\\c# winform\\mobileshoppeweb\\mobileshoppeweb\\controllers\\mobilescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|solutionrelative:mobileshoppeweb\\controllers\\mobilescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|c:\\users\\tonth\\onedrive\\m\u00E1y t\u00EDnh\\c# winform\\mobileshoppeweb\\mobileshoppeweb\\controllers\\salescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|solutionrelative:mobileshoppeweb\\controllers\\salescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|c:\\users\\tonth\\onedrive\\m\u00E1y t\u00EDnh\\c# winform\\mobileshoppeweb\\mobileshoppeweb\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|solutionrelative:mobileshoppeweb\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|c:\\users\\tonth\\onedrive\\m\u00E1y t\u00EDnh\\c# winform\\mobileshoppeweb\\mobileshoppeweb\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|solutionrelative:mobileshoppeweb\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|c:\\users\\tonth\\onedrive\\m\u00E1y t\u00EDnh\\c# winform\\mobileshoppeweb\\mobileshoppeweb\\models\\viewmodels\\dashboardviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|solutionrelative:mobileshoppeweb\\models\\viewmodels\\dashboardviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|c:\\users\\tonth\\onedrive\\m\u00E1y t\u00EDnh\\c# winform\\mobileshoppeweb\\mobileshoppeweb\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|solutionrelative:mobileshoppeweb\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|c:\\users\\tonth\\onedrive\\m\u00E1y t\u00EDnh\\c# winform\\mobileshoppeweb\\mobileshoppeweb\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|solutionrelative:mobileshoppeweb\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|c:\\users\\tonth\\onedrive\\m\u00E1y t\u00EDnh\\c# winform\\mobileshoppeweb\\mobileshoppeweb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|solutionrelative:mobileshoppeweb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|c:\\users\\tonth\\onedrive\\m\u00E1y t\u00EDnh\\c# winform\\mobileshoppeweb\\mobileshoppeweb\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|solutionrelative:mobileshoppeweb\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|c:\\users\\tonth\\onedrive\\m\u00E1y t\u00EDnh\\c# winform\\mobileshoppeweb\\mobileshoppeweb\\utils\\passwordhasher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|solutionrelative:mobileshoppeweb\\utils\\passwordhasher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|c:\\users\\tonth\\onedrive\\m\u00E1y t\u00EDnh\\c# winform\\mobileshoppeweb\\mobileshoppeweb\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|solutionrelative:mobileshoppeweb\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|c:\\users\\tonth\\onedrive\\m\u00E1y t\u00EDnh\\c# winform\\mobileshoppeweb\\mobileshoppeweb\\models\\viewmodels\\loginvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|solutionrelative:mobileshoppeweb\\models\\viewmodels\\loginvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|c:\\users\\tonth\\onedrive\\m\u00E1y t\u00EDnh\\c# winform\\mobileshoppeweb\\mobileshoppeweb\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|solutionrelative:mobileshoppeweb\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|c:\\users\\tonth\\onedrive\\m\u00E1y t\u00EDnh\\c# winform\\mobileshoppeweb\\mobileshoppeweb\\models\\sale.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|solutionrelative:mobileshoppeweb\\models\\sale.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|c:\\users\\tonth\\onedrive\\m\u00E1y t\u00EDnh\\c# winform\\mobileshoppeweb\\mobileshoppeweb\\data\\mobileshoppecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|solutionrelative:mobileshoppeweb\\data\\mobileshoppecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|c:\\users\\tonth\\onedrive\\m\u00E1y t\u00EDnh\\c# winform\\mobileshoppeweb\\mobileshoppeweb\\views\\account\\denied.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|solutionrelative:mobileshoppeweb\\views\\account\\denied.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|c:\\users\\tonth\\onedrive\\m\u00E1y t\u00EDnh\\c# winform\\mobileshoppeweb\\mobileshoppeweb\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|solutionrelative:mobileshoppeweb\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|c:\\users\\tonth\\onedrive\\m\u00E1y t\u00EDnh\\c# winform\\mobileshoppeweb\\mobileshoppeweb\\views\\stocktransactions\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|solutionrelative:mobileshoppeweb\\views\\stocktransactions\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|c:\\users\\tonth\\onedrive\\m\u00E1y t\u00EDnh\\c# winform\\mobileshoppeweb\\mobileshoppeweb\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|solutionrelative:mobileshoppeweb\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|c:\\users\\tonth\\onedrive\\m\u00E1y t\u00EDnh\\c# winform\\mobileshoppeweb\\mobileshoppeweb\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|solutionrelative:mobileshoppeweb\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|c:\\users\\tonth\\onedrive\\m\u00E1y t\u00EDnh\\c# winform\\mobileshoppeweb\\mobileshoppeweb\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|solutionrelative:mobileshoppeweb\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|c:\\users\\tonth\\onedrive\\m\u00E1y t\u00EDnh\\c# winform\\mobileshoppeweb\\mobileshoppeweb\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|solutionrelative:mobileshoppeweb\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|c:\\users\\tonth\\onedrive\\m\u00E1y t\u00EDnh\\c# winform\\mobileshoppeweb\\mobileshoppeweb\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|solutionrelative:mobileshoppeweb\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|c:\\users\\tonth\\onedrive\\m\u00E1y t\u00EDnh\\c# winform\\mobileshoppeweb\\mobileshoppeweb\\migrations\\20250813185645_syncmodel_20250812.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|solutionrelative:mobileshoppeweb\\migrations\\20250813185645_syncmodel_20250812.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|c:\\users\\tonth\\onedrive\\m\u00E1y t\u00EDnh\\c# winform\\mobileshoppeweb\\mobileshoppeweb\\models\\viewmodels\\salecreatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|solutionrelative:mobileshoppeweb\\models\\viewmodels\\salecreatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|c:\\users\\tonth\\onedrive\\m\u00E1y t\u00EDnh\\c# winform\\mobileshoppeweb\\mobileshoppeweb\\models\\viewmodels\\imeilookupvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|solutionrelative:mobileshoppeweb\\models\\viewmodels\\imeilookupvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|c:\\users\\tonth\\onedrive\\m\u00E1y t\u00EDnh\\c# winform\\mobileshoppeweb\\mobileshoppeweb\\controllers\\inventorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|solutionrelative:mobileshoppeweb\\controllers\\inventorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|c:\\users\\tonth\\onedrive\\m\u00E1y t\u00EDnh\\c# winform\\mobileshoppeweb\\mobileshoppeweb\\controllers\\stocktransactionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|solutionrelative:mobileshoppeweb\\controllers\\stocktransactionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|c:\\users\\tonth\\onedrive\\m\u00E1y t\u00EDnh\\c# winform\\mobileshoppeweb\\mobileshoppeweb\\controllers\\mobilemodelscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|solutionrelative:mobileshoppeweb\\controllers\\mobilemodelscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|c:\\users\\tonth\\onedrive\\m\u00E1y t\u00EDnh\\c# winform\\mobileshoppeweb\\mobileshoppeweb\\controllers\\companiescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|solutionrelative:mobileshoppeweb\\controllers\\companiescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|c:\\users\\tonth\\onedrive\\m\u00E1y t\u00EDnh\\c# winform\\mobileshoppeweb\\mobileshoppeweb\\mobileshoppeweb.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|solutionrelative:mobileshoppeweb\\mobileshoppeweb.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|c:\\users\\tonth\\onedrive\\m\u00E1y t\u00EDnh\\c# winform\\mobileshoppeweb\\mobileshoppeweb\\views\\sales\\imeilookup.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|solutionrelative:mobileshoppeweb\\views\\sales\\imeilookup.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|c:\\users\\tonth\\onedrive\\m\u00E1y t\u00EDnh\\c# winform\\mobileshoppeweb\\mobileshoppeweb\\views\\sales\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|solutionrelative:mobileshoppeweb\\views\\sales\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|c:\\users\\tonth\\onedrive\\m\u00E1y t\u00EDnh\\c# winform\\mobileshoppeweb\\mobileshoppeweb\\views\\sales\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|solutionrelative:mobileshoppeweb\\views\\sales\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|c:\\users\\tonth\\onedrive\\m\u00E1y t\u00EDnh\\c# winform\\mobileshoppeweb\\mobileshoppeweb\\views\\sales\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|solutionrelative:mobileshoppeweb\\views\\sales\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|c:\\users\\tonth\\onedrive\\m\u00E1y t\u00EDnh\\c# winform\\mobileshoppeweb\\mobileshoppeweb\\models\\viewmodels\\inventorydetailsvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|solutionrelative:mobileshoppeweb\\models\\viewmodels\\inventorydetailsvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|c:\\users\\tonth\\onedrive\\m\u00E1y t\u00EDnh\\c# winform\\mobileshoppeweb\\mobileshoppeweb\\views\\inventory\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|solutionrelative:mobileshoppeweb\\views\\inventory\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|c:\\users\\tonth\\onedrive\\m\u00E1y t\u00EDnh\\c# winform\\mobileshoppeweb\\mobileshoppeweb\\views\\inventory\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|solutionrelative:mobileshoppeweb\\views\\inventory\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|c:\\users\\tonth\\onedrive\\m\u00E1y t\u00EDnh\\c# winform\\mobileshoppeweb\\mobileshoppeweb\\views\\users\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|solutionrelative:mobileshoppeweb\\views\\users\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|c:\\users\\tonth\\onedrive\\m\u00E1y t\u00EDnh\\c# winform\\mobileshoppeweb\\mobileshoppeweb\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|solutionrelative:mobileshoppeweb\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|c:\\users\\tonth\\onedrive\\m\u00E1y t\u00EDnh\\c# winform\\mobileshoppeweb\\mobileshoppeweb\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|solutionrelative:mobileshoppeweb\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|c:\\users\\tonth\\onedrive\\m\u00E1y t\u00EDnh\\c# winform\\mobileshoppeweb\\mobileshoppeweb\\views\\mobilemodels\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|solutionrelative:mobileshoppeweb\\views\\mobilemodels\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|c:\\users\\tonth\\onedrive\\m\u00E1y t\u00EDnh\\c# winform\\mobileshoppeweb\\mobileshoppeweb\\views\\mobiles\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|solutionrelative:mobileshoppeweb\\views\\mobiles\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|c:\\users\\tonth\\onedrive\\m\u00E1y t\u00EDnh\\c# winform\\mobileshoppeweb\\mobileshoppeweb\\models\\stocktransaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|solutionrelative:mobileshoppeweb\\models\\stocktransaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|c:\\users\\tonth\\onedrive\\m\u00E1y t\u00EDnh\\c# winform\\mobileshoppeweb\\mobileshoppeweb\\views\\companies\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|solutionrelative:mobileshoppeweb\\views\\companies\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|c:\\users\\tonth\\onedrive\\m\u00E1y t\u00EDnh\\c# winform\\mobileshoppeweb\\mobileshoppeweb\\views\\stocktransactions\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|solutionrelative:mobileshoppeweb\\views\\stocktransactions\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|c:\\users\\tonth\\onedrive\\m\u00E1y t\u00EDnh\\c# winform\\mobileshoppeweb\\mobileshoppeweb\\views\\mobilemodels\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|solutionrelative:mobileshoppeweb\\views\\mobilemodels\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|c:\\users\\tonth\\onedrive\\m\u00E1y t\u00EDnh\\c# winform\\mobileshoppeweb\\mobileshoppeweb\\migrations\\20250731160729_update_mobilemodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|solutionrelative:mobileshoppeweb\\migrations\\20250731160729_update_mobilemodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|c:\\users\\tonth\\onedrive\\m\u00E1y t\u00EDnh\\c# winform\\mobileshoppeweb\\mobileshoppeweb\\migrations\\20250728152859_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|solutionrelative:mobileshoppeweb\\migrations\\20250728152859_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|c:\\users\\tonth\\onedrive\\m\u00E1y t\u00EDnh\\c# winform\\mobileshoppeweb\\mobileshoppeweb\\models\\company.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|solutionrelative:mobileshoppeweb\\models\\company.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|c:\\users\\tonth\\onedrive\\m\u00E1y t\u00EDnh\\c# winform\\mobileshoppeweb\\mobileshoppeweb\\migrations\\20250731154306_addmobilemodeltable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|solutionrelative:mobileshoppeweb\\migrations\\20250731154306_addmobilemodeltable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|c:\\users\\tonth\\onedrive\\m\u00E1y t\u00EDnh\\c# winform\\mobileshoppeweb\\mobileshoppeweb\\migrations\\20250801084617_add_transaction_table.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|solutionrelative:mobileshoppeweb\\migrations\\20250801084617_add_transaction_table.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|c:\\users\\tonth\\onedrive\\m\u00E1y t\u00EDnh\\c# winform\\mobileshoppeweb\\mobileshoppeweb\\migrations\\20250803155911_add_mobile_table.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|solutionrelative:mobileshoppeweb\\migrations\\20250803155911_add_mobile_table.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|c:\\users\\tonth\\onedrive\\m\u00E1y t\u00EDnh\\c# winform\\mobileshoppeweb\\mobileshoppeweb\\migrations\\20250804154551_add_user_table.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|solutionrelative:mobileshoppeweb\\migrations\\20250804154551_add_user_table.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|c:\\users\\tonth\\onedrive\\m\u00E1y t\u00EDnh\\c# winform\\mobileshoppeweb\\mobileshoppeweb\\migrations\\20250809151025_addcustomersale.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{690801A7-2768-4F90-8E30-D58B6CE0956C}|MobileShoppeWeb\\MobileShoppeWeb.csproj|solutionrelative:mobileshoppeweb\\migrations\\20250809151025_addcustomersale.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Views\\Customers\\Index.cshtml",
+              "RelativeDocumentMoniker": "MobileShoppeWeb\\Views\\Customers\\Index.cshtml",
+              "ToolTip": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Views\\Customers\\Index.cshtml",
+              "RelativeToolTip": "MobileShoppeWeb\\Views\\Customers\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-21T18:34:44.704Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CustomersController.cs",
+              "DocumentMoniker": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Controllers\\CustomersController.cs",
+              "RelativeDocumentMoniker": "MobileShoppeWeb\\Controllers\\CustomersController.cs",
+              "ToolTip": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Controllers\\CustomersController.cs",
+              "RelativeToolTip": "MobileShoppeWeb\\Controllers\\CustomersController.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAASwDcAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T18:32:03.22Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Views\\Customers\\Details.cshtml",
+              "RelativeDocumentMoniker": "MobileShoppeWeb\\Views\\Customers\\Details.cshtml",
+              "ToolTip": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Views\\Customers\\Details.cshtml",
+              "RelativeToolTip": "MobileShoppeWeb\\Views\\Customers\\Details.cshtml",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAiwAkAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-21T18:42:58.714Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MobileModel.cs",
+              "DocumentMoniker": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Models\\MobileModel.cs",
+              "RelativeDocumentMoniker": "MobileShoppeWeb\\Models\\MobileModel.cs",
+              "ToolTip": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Models\\MobileModel.cs",
+              "RelativeToolTip": "MobileShoppeWeb\\Models\\MobileModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T15:41:43.097Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Mobile.cs",
+              "DocumentMoniker": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Models\\Mobile.cs",
+              "RelativeDocumentMoniker": "MobileShoppeWeb\\Models\\Mobile.cs",
+              "ToolTip": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Models\\Mobile.cs",
+              "RelativeToolTip": "MobileShoppeWeb\\Models\\Mobile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAkwA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T15:58:04.787Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MobilesController.cs",
+              "DocumentMoniker": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Controllers\\MobilesController.cs",
+              "RelativeDocumentMoniker": "MobileShoppeWeb\\Controllers\\MobilesController.cs",
+              "ToolTip": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Controllers\\MobilesController.cs",
+              "RelativeToolTip": "MobileShoppeWeb\\Controllers\\MobilesController.cs",
+              "ViewState": "AgIAAJwAAAAAAAAAAAAiwKYAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T16:00:41.824Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "MobileShoppeWeb\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "MobileShoppeWeb\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAuwDMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T06:06:16.735Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "MobileShoppeWeb\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "MobileShoppeWeb\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAAwFcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-21T15:38:34.971Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CustomerViewModels.cs",
+              "DocumentMoniker": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Models\\ViewModels\\CustomerViewModels.cs",
+              "RelativeDocumentMoniker": "MobileShoppeWeb\\Models\\ViewModels\\CustomerViewModels.cs",
+              "ToolTip": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Models\\ViewModels\\CustomerViewModels.cs",
+              "RelativeToolTip": "MobileShoppeWeb\\Models\\ViewModels\\CustomerViewModels.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T19:16:33.766Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "SalesController.cs",
+              "DocumentMoniker": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Controllers\\SalesController.cs",
+              "RelativeDocumentMoniker": "MobileShoppeWeb\\Controllers\\SalesController.cs",
+              "ToolTip": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Controllers\\SalesController.cs",
+              "RelativeToolTip": "MobileShoppeWeb\\Controllers\\SalesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAACB5wBUAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T09:14:51.688Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "MobileShoppeWeb\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "MobileShoppeWeb\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAADwAAAAAAAAAAAAswEkAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-08-21T15:37:14.302Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "MobileShoppeWeb\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "MobileShoppeWeb\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAF0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-28T16:15:57.849Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Models\\Customer.cs",
+              "RelativeDocumentMoniker": "MobileShoppeWeb\\Models\\Customer.cs",
+              "ToolTip": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Models\\Customer.cs",
+              "RelativeToolTip": "MobileShoppeWeb\\Models\\Customer.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAA4wCMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T09:12:52.983Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DashboardViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Models\\ViewModels\\DashboardViewModel.cs",
+              "RelativeDocumentMoniker": "MobileShoppeWeb\\Models\\ViewModels\\DashboardViewModel.cs",
+              "ToolTip": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Models\\ViewModels\\DashboardViewModel.cs",
+              "RelativeToolTip": "MobileShoppeWeb\\Models\\ViewModels\\DashboardViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T15:51:45.186Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Program.cs",
+              "RelativeDocumentMoniker": "MobileShoppeWeb\\Program.cs",
+              "ToolTip": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Program.cs",
+              "RelativeToolTip": "MobileShoppeWeb\\Program.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAAAFoAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-28T15:19:58.399Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "MobileShoppeWeb\\Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "MobileShoppeWeb\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAADIAAAAAAAAAAAAAACsAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-10T08:10:38.615Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "PasswordHasher.cs",
+              "DocumentMoniker": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Utils\\PasswordHasher.cs",
+              "RelativeDocumentMoniker": "MobileShoppeWeb\\Utils\\PasswordHasher.cs",
+              "ToolTip": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Utils\\PasswordHasher.cs",
+              "RelativeToolTip": "MobileShoppeWeb\\Utils\\PasswordHasher.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAYwBkAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T08:01:12.846Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Models\\User.cs",
+              "RelativeDocumentMoniker": "MobileShoppeWeb\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Models\\User.cs",
+              "RelativeToolTip": "MobileShoppeWeb\\Models\\User.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACsAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T15:44:44.617Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "LoginVM.cs",
+              "DocumentMoniker": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Models\\ViewModels\\LoginVM.cs",
+              "RelativeDocumentMoniker": "MobileShoppeWeb\\Models\\ViewModels\\LoginVM.cs",
+              "ToolTip": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Models\\ViewModels\\LoginVM.cs",
+              "RelativeToolTip": "MobileShoppeWeb\\Models\\ViewModels\\LoginVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T11:15:26.7Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "MobileShoppeWeb\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "MobileShoppeWeb\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T08:09:35.999Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Sale.cs",
+              "DocumentMoniker": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Models\\Sale.cs",
+              "RelativeDocumentMoniker": "MobileShoppeWeb\\Models\\Sale.cs",
+              "ToolTip": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Models\\Sale.cs",
+              "RelativeToolTip": "MobileShoppeWeb\\Models\\Sale.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAywBMAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T09:13:13.753Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Denied.cshtml",
+              "DocumentMoniker": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Views\\Account\\Denied.cshtml",
+              "RelativeDocumentMoniker": "MobileShoppeWeb\\Views\\Account\\Denied.cshtml",
+              "ToolTip": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Views\\Account\\Denied.cshtml",
+              "RelativeToolTip": "MobileShoppeWeb\\Views\\Account\\Denied.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-10T08:11:10.821Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "MobileShoppeContext.cs",
+              "DocumentMoniker": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Data\\MobileShoppeContext.cs",
+              "RelativeDocumentMoniker": "MobileShoppeWeb\\Data\\MobileShoppeContext.cs",
+              "ToolTip": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Data\\MobileShoppeContext.cs",
+              "RelativeToolTip": "MobileShoppeWeb\\Data\\MobileShoppeContext.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAADwvygAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-28T15:15:48.044Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "MobileShoppeWeb\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "MobileShoppeWeb\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-06T15:20:06.63Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Views\\StockTransactions\\Index.cshtml",
+              "RelativeDocumentMoniker": "MobileShoppeWeb\\Views\\StockTransactions\\Index.cshtml",
+              "ToolTip": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Views\\StockTransactions\\Index.cshtml",
+              "RelativeToolTip": "MobileShoppeWeb\\Views\\StockTransactions\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-02T08:35:08.364Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "MobileShoppeWeb\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "MobileShoppeWeb\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-15T05:28:32.956Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "MobileShoppeWeb\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Properties\\launchSettings.json",
+              "RelativeToolTip": "MobileShoppeWeb\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-10T14:46:46.919Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "MobileShoppeWeb\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "MobileShoppeWeb\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-06T15:20:26.201Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\appsettings.json",
+              "RelativeDocumentMoniker": "MobileShoppeWeb\\appsettings.json",
+              "ToolTip": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\appsettings.json",
+              "RelativeToolTip": "MobileShoppeWeb\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-28T15:16:58.056Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "MobileShoppeWeb\\Controllers\\UsersController.cs",
+              "ToolTip": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "MobileShoppeWeb\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAALYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T15:49:30.9Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "20250813185645_SyncModel_20250812.cs",
+              "DocumentMoniker": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Migrations\\20250813185645_SyncModel_20250812.cs",
+              "RelativeDocumentMoniker": "MobileShoppeWeb\\Migrations\\20250813185645_SyncModel_20250812.cs",
+              "ToolTip": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Migrations\\20250813185645_SyncModel_20250812.cs",
+              "RelativeToolTip": "MobileShoppeWeb\\Migrations\\20250813185645_SyncModel_20250812.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T18:56:46Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "ImeiLookupVM.cs",
+              "DocumentMoniker": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Models\\ViewModels\\ImeiLookupVM.cs",
+              "RelativeDocumentMoniker": "MobileShoppeWeb\\Models\\ViewModels\\ImeiLookupVM.cs",
+              "ToolTip": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Models\\ViewModels\\ImeiLookupVM.cs",
+              "RelativeToolTip": "MobileShoppeWeb\\Models\\ViewModels\\ImeiLookupVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T15:37:15.861Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "InventoryController.cs",
+              "DocumentMoniker": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Controllers\\InventoryController.cs",
+              "RelativeDocumentMoniker": "MobileShoppeWeb\\Controllers\\InventoryController.cs",
+              "ToolTip": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Controllers\\InventoryController.cs",
+              "RelativeToolTip": "MobileShoppeWeb\\Controllers\\InventoryController.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAwDkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T06:45:47.433Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "SaleCreateVM.cs",
+              "DocumentMoniker": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Models\\ViewModels\\SaleCreateVM.cs",
+              "RelativeDocumentMoniker": "MobileShoppeWeb\\Models\\ViewModels\\SaleCreateVM.cs",
+              "ToolTip": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Models\\ViewModels\\SaleCreateVM.cs",
+              "RelativeToolTip": "MobileShoppeWeb\\Models\\ViewModels\\SaleCreateVM.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAYwCAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T09:14:20.97Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "StockTransactionsController.cs",
+              "DocumentMoniker": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Controllers\\StockTransactionsController.cs",
+              "RelativeDocumentMoniker": "MobileShoppeWeb\\Controllers\\StockTransactionsController.cs",
+              "ToolTip": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Controllers\\StockTransactionsController.cs",
+              "RelativeToolTip": "MobileShoppeWeb\\Controllers\\StockTransactionsController.cs",
+              "ViewState": "AgIAAK0AAAAAAAAAAAAAAMQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T08:48:50.959Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "MobileModelsController.cs",
+              "DocumentMoniker": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Controllers\\MobileModelsController.cs",
+              "RelativeDocumentMoniker": "MobileShoppeWeb\\Controllers\\MobileModelsController.cs",
+              "ToolTip": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Controllers\\MobileModelsController.cs",
+              "RelativeToolTip": "MobileShoppeWeb\\Controllers\\MobileModelsController.cs",
+              "ViewState": "AgIAAJgAAAAAAAAAAAAQwKMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T15:45:02.38Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "CompaniesController.cs",
+              "DocumentMoniker": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Controllers\\CompaniesController.cs",
+              "RelativeDocumentMoniker": "MobileShoppeWeb\\Controllers\\CompaniesController.cs",
+              "ToolTip": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Controllers\\CompaniesController.cs",
+              "RelativeToolTip": "MobileShoppeWeb\\Controllers\\CompaniesController.cs",
+              "ViewState": "AgIAAIYAAAAAAAAAAAAAAJ0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-28T15:41:52.765Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Views\\Sales\\Details.cshtml",
+              "RelativeDocumentMoniker": "MobileShoppeWeb\\Views\\Sales\\Details.cshtml",
+              "ToolTip": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Views\\Sales\\Details.cshtml",
+              "RelativeToolTip": "MobileShoppeWeb\\Views\\Sales\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-09T15:03:54.638Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "ImeiLookup.cshtml",
+              "DocumentMoniker": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Views\\Sales\\ImeiLookup.cshtml",
+              "RelativeDocumentMoniker": "MobileShoppeWeb\\Views\\Sales\\ImeiLookup.cshtml",
+              "ToolTip": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Views\\Sales\\ImeiLookup.cshtml",
+              "RelativeToolTip": "MobileShoppeWeb\\Views\\Sales\\ImeiLookup.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC8AAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-09T15:45:08.901Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "MobileShoppeWeb.csproj",
+              "DocumentMoniker": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\MobileShoppeWeb.csproj",
+              "RelativeDocumentMoniker": "MobileShoppeWeb\\MobileShoppeWeb.csproj",
+              "ToolTip": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\MobileShoppeWeb.csproj",
+              "RelativeToolTip": "MobileShoppeWeb\\MobileShoppeWeb.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwBEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-07-28T15:10:28.241Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Views\\Sales\\Index.cshtml",
+              "RelativeDocumentMoniker": "MobileShoppeWeb\\Views\\Sales\\Index.cshtml",
+              "ToolTip": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Views\\Sales\\Index.cshtml",
+              "RelativeToolTip": "MobileShoppeWeb\\Views\\Sales\\Index.cshtml",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAuwB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-09T15:04:58.558Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "20250809151025_AddCustomerSale.cs",
+              "DocumentMoniker": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Migrations\\20250809151025_AddCustomerSale.cs",
+              "RelativeDocumentMoniker": "MobileShoppeWeb\\Migrations\\20250809151025_AddCustomerSale.cs",
+              "ToolTip": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Migrations\\20250809151025_AddCustomerSale.cs",
+              "RelativeToolTip": "MobileShoppeWeb\\Migrations\\20250809151025_AddCustomerSale.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T15:10:26.283Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Views\\Sales\\Create.cshtml",
+              "RelativeDocumentMoniker": "MobileShoppeWeb\\Views\\Sales\\Create.cshtml",
+              "ToolTip": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Views\\Sales\\Create.cshtml",
+              "RelativeToolTip": "MobileShoppeWeb\\Views\\Sales\\Create.cshtml",
+              "ViewState": "AgIAADMAAAAAAAAAAAAuwE8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-09T15:03:07.753Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "InventoryDetailsVM.cs",
+              "DocumentMoniker": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Models\\ViewModels\\InventoryDetailsVM.cs",
+              "RelativeDocumentMoniker": "MobileShoppeWeb\\Models\\ViewModels\\InventoryDetailsVM.cs",
+              "ToolTip": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Models\\ViewModels\\InventoryDetailsVM.cs",
+              "RelativeToolTip": "MobileShoppeWeb\\Models\\ViewModels\\InventoryDetailsVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T08:30:02.242Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Views\\Inventory\\Index.cshtml",
+              "RelativeDocumentMoniker": "MobileShoppeWeb\\Views\\Inventory\\Index.cshtml",
+              "ToolTip": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Views\\Inventory\\Index.cshtml",
+              "RelativeToolTip": "MobileShoppeWeb\\Views\\Inventory\\Index.cshtml",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAIwEMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-09T06:54:29.669Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Views\\Inventory\\Details.cshtml",
+              "RelativeDocumentMoniker": "MobileShoppeWeb\\Views\\Inventory\\Details.cshtml",
+              "ToolTip": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Views\\Inventory\\Details.cshtml",
+              "RelativeToolTip": "MobileShoppeWeb\\Views\\Inventory\\Details.cshtml",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAYwD4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-09T08:39:25.226Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "MobileShoppeWeb\\Views\\Shared\\Error.cshtml",
+              "ToolTip": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "MobileShoppeWeb\\Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-06T15:50:03.161Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Views\\Users\\Create.cshtml",
+              "RelativeDocumentMoniker": "MobileShoppeWeb\\Views\\Users\\Create.cshtml",
+              "ToolTip": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Views\\Users\\Create.cshtml",
+              "RelativeToolTip": "MobileShoppeWeb\\Views\\Users\\Create.cshtml",
+              "ViewState": "AgIAABkAAAAAAAAAAAAYwCYAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-04T15:49:57.812Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "MobileShoppeWeb\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "MobileShoppeWeb\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T15:57:25.956Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "20250804154551_Add_User_Table.cs",
+              "DocumentMoniker": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Migrations\\20250804154551_Add_User_Table.cs",
+              "RelativeDocumentMoniker": "MobileShoppeWeb\\Migrations\\20250804154551_Add_User_Table.cs",
+              "ToolTip": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Migrations\\20250804154551_Add_User_Table.cs",
+              "RelativeToolTip": "MobileShoppeWeb\\Migrations\\20250804154551_Add_User_Table.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T15:45:51.53Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Views\\Mobiles\\Create.cshtml",
+              "RelativeDocumentMoniker": "MobileShoppeWeb\\Views\\Mobiles\\Create.cshtml",
+              "ToolTip": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Views\\Mobiles\\Create.cshtml",
+              "RelativeToolTip": "MobileShoppeWeb\\Views\\Mobiles\\Create.cshtml",
+              "ViewState": "AgIAACIAAAAAAAAAAAAYwC8AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-03T16:06:07.285Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Views\\MobileModels\\Create.cshtml",
+              "RelativeDocumentMoniker": "MobileShoppeWeb\\Views\\MobileModels\\Create.cshtml",
+              "ToolTip": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Views\\MobileModels\\Create.cshtml",
+              "RelativeToolTip": "MobileShoppeWeb\\Views\\MobileModels\\Create.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAYwCsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-31T16:05:50.964Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Views\\StockTransactions\\Create.cshtml",
+              "RelativeDocumentMoniker": "MobileShoppeWeb\\Views\\StockTransactions\\Create.cshtml",
+              "ToolTip": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Views\\StockTransactions\\Create.cshtml",
+              "RelativeToolTip": "MobileShoppeWeb\\Views\\StockTransactions\\Create.cshtml",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAYwDEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-02T08:17:09.984Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "20250803155911_Add_Mobile_Table.cs",
+              "DocumentMoniker": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Migrations\\20250803155911_Add_Mobile_Table.cs",
+              "RelativeDocumentMoniker": "MobileShoppeWeb\\Migrations\\20250803155911_Add_Mobile_Table.cs",
+              "ToolTip": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Migrations\\20250803155911_Add_Mobile_Table.cs",
+              "RelativeToolTip": "MobileShoppeWeb\\Migrations\\20250803155911_Add_Mobile_Table.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T15:59:12.167Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Views\\Companies\\Create.cshtml",
+              "RelativeDocumentMoniker": "MobileShoppeWeb\\Views\\Companies\\Create.cshtml",
+              "ToolTip": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Views\\Companies\\Create.cshtml",
+              "RelativeToolTip": "MobileShoppeWeb\\Views\\Companies\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-03T15:39:44.117Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "StockTransaction.cs",
+              "DocumentMoniker": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Models\\StockTransaction.cs",
+              "RelativeDocumentMoniker": "MobileShoppeWeb\\Models\\StockTransaction.cs",
+              "ToolTip": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Models\\StockTransaction.cs",
+              "RelativeToolTip": "MobileShoppeWeb\\Models\\StockTransaction.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAIwA8AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T08:33:04.236Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "20250731160729_Update_MobileModels.cs",
+              "DocumentMoniker": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Migrations\\20250731160729_Update_MobileModels.cs",
+              "RelativeDocumentMoniker": "MobileShoppeWeb\\Migrations\\20250731160729_Update_MobileModels.cs",
+              "ToolTip": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Migrations\\20250731160729_Update_MobileModels.cs",
+              "RelativeToolTip": "MobileShoppeWeb\\Migrations\\20250731160729_Update_MobileModels.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T16:07:30.017Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "20250801084617_Add_Transaction_Table.cs",
+              "DocumentMoniker": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Migrations\\20250801084617_Add_Transaction_Table.cs",
+              "RelativeDocumentMoniker": "MobileShoppeWeb\\Migrations\\20250801084617_Add_Transaction_Table.cs",
+              "ToolTip": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Migrations\\20250801084617_Add_Transaction_Table.cs",
+              "RelativeToolTip": "MobileShoppeWeb\\Migrations\\20250801084617_Add_Transaction_Table.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T08:46:17.709Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Views\\MobileModels\\Index.cshtml",
+              "RelativeDocumentMoniker": "MobileShoppeWeb\\Views\\MobileModels\\Index.cshtml",
+              "ToolTip": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Views\\MobileModels\\Index.cshtml",
+              "RelativeToolTip": "MobileShoppeWeb\\Views\\MobileModels\\Index.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAIBZwC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-31T16:02:35.989Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "20250731154306_AddMobileModelTable.cs",
+              "DocumentMoniker": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Migrations\\20250731154306_AddMobileModelTable.cs",
+              "RelativeDocumentMoniker": "MobileShoppeWeb\\Migrations\\20250731154306_AddMobileModelTable.cs",
+              "ToolTip": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Migrations\\20250731154306_AddMobileModelTable.cs",
+              "RelativeToolTip": "MobileShoppeWeb\\Migrations\\20250731154306_AddMobileModelTable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T15:43:07.206Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "20250728152859_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Migrations\\20250728152859_InitialCreate.cs",
+              "RelativeDocumentMoniker": "MobileShoppeWeb\\Migrations\\20250728152859_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Migrations\\20250728152859_InitialCreate.cs",
+              "RelativeToolTip": "MobileShoppeWeb\\Migrations\\20250728152859_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-28T15:28:59.848Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "Company.cs",
+              "DocumentMoniker": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Models\\Company.cs",
+              "RelativeDocumentMoniker": "MobileShoppeWeb\\Models\\Company.cs",
+              "ToolTip": "C:\\Users\\tonth\\OneDrive\\M\u00E1y t\u00EDnh\\C# winform\\MobileShoppeWeb\\MobileShoppeWeb\\Models\\Company.cs",
+              "RelativeToolTip": "MobileShoppeWeb\\Models\\Company.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-28T15:16:45.564Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

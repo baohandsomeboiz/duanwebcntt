@@ -1,0 +1,66 @@
+﻿@model MobileShoppeWeb.Models.ViewModels.ImeiLookupVM
+
+@{
+    ViewData["Title"] = "Tra cứu IMEI - Khách hàng";
+}
+
+<h2>@ViewData["Title"]</h2>
+<hr />
+
+<form asp-action="ImeiLookup" method="post" class="row g-3 mb-3" autocomplete="off">
+    <div asp-validation-summary="All" class="text-danger"></div>
+
+    <div class="col-md-4">
+        <label asp-for="IMEI" class="form-label"></label>
+        <input asp-for="IMEI" class="form-control"
+               minlength="15" maxlength="16" pattern="\d{15,16}"
+               placeholder="Nhập 15–16 số IMEI" />
+        <span asp-validation-for="IMEI" class="text-danger"></span>
+    </div>
+
+    <div class="col-md-2 align-self-end">
+        <button class="btn btn-primary">Tìm</button>
+    </div>
+</form>
+
+@if (Model?.Found == true)
+{
+    <div class="alert @(Model.IsSold ? "alert-warning" : "alert-success")">
+        @Model.Message
+    </div>
+
+    <div class="card mb-3">
+        <div class="card-body">
+            <h5 class="card-title">Thiết bị</h5>
+            <p class="mb-1"><strong>IMEI:</strong> @Model.IMEI</p>
+            <p class="mb-1"><strong>Model:</strong> @Model.ModelNum</p>
+            <p class="mb-0"><strong>Hãng:</strong> @Model.Company</p>
+        </div>
+    </div>
+
+    @if (Model.IsSold)
+    {
+        <div class="card">
+            <div class="card-body">
+                <h5 class="card-title">Khách hàng</h5>
+                <p class="mb-1"><strong>Tên:</strong> @Model.CustomerName</p>
+                <p class="mb-1"><strong>Điện thoại:</strong> @Model.Phone</p>
+                <p class="mb-1"><strong>Email:</strong> @Model.Email</p>
+                <p class="mb-1"><strong>Ngày bán:</strong> @Model.SaleDate?.ToString("dd/MM/yyyy HH:mm")</p>
+                <p class="mb-0"><strong>Giá:</strong> @Model.Price?.ToString("n0")</p>
+                <a asp-controller="Sales" asp-action="Details" asp-route-id="@Model.SaleID"
+                   class="btn btn-outline-primary mt-2">Xem hoá đơn</a>
+            </div>
+        </div>
+    }
+}
+else if (!string.IsNullOrWhiteSpace(Model?.IMEI))
+{
+    <div class="alert alert-danger">@Model?.Message</div>
+}
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

@@ -1,0 +1,55 @@
+﻿@model MobileShoppeWeb.Models.StockTransaction
+
+@{
+    ViewData["Title"] = "Nhập hàng";
+}
+
+<h1>Nhập hàng</h1>
+
+<!-- Hiển thị lỗi ModelState nếu có (từ controller) -->
+@if (ViewBag.ErrorDebug != null && !string.IsNullOrEmpty(ViewBag.ErrorDebug))
+{
+    <div class="alert alert-danger">@Html.Raw(ViewBag.ErrorDebug)</div>
+}
+
+<h4>Giao dịch nhập kho (StockTransaction)</h4>
+<hr />
+<div class="row">
+    <div class="col-md-6">
+        <form asp-action="Create">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+            <!-- Dropdown chọn mẫu điện thoại -->
+            <div class="form-group mb-2">
+                <label asp-for="ModelID" class="control-label"></label>
+                <select asp-for="ModelID" class="form-control" asp-items="ViewBag.ModelID"></select>
+                <span asp-validation-for="ModelID" class="text-danger"></span>
+            </div>
+
+            <!-- Số lượng nhập -->
+            <div class="form-group mb-2">
+                <label asp-for="Quantity" class="control-label"></label>
+                <input asp-for="Quantity" class="form-control" min="1" />
+                <span asp-validation-for="Quantity" class="text-danger"></span>
+            </div>
+
+            <!-- Số tiền -->
+            <div class="form-group mb-2">
+                <label asp-for="Amount" class="control-label"></label>
+                <input asp-for="Amount" class="form-control" min="0" />
+                <span asp-validation-for="Amount" class="text-danger"></span>
+            </div>
+
+            <div class="form-group">
+                <input type="submit" value="Tạo giao dịch" class="btn btn-primary" />
+                <a asp-action="Index" class="btn btn-secondary">Quay lại danh sách</a>
+            </div>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

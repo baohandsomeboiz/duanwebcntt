@@ -1,0 +1,35 @@
+﻿@model IEnumerable<MobileShoppeWeb.Models.ViewModels.CustomerListViewModel>
+
+@{
+    ViewData["Title"] = "Danh sách khách hàng";
+}
+
+<h2 class="mb-4">Danh sách khách hàng</h2>
+
+<table class="table table-bordered table-striped">
+    <thead class="table-dark">
+        <tr>
+            <th>Tên khách hàng</th>
+            <th>Email</th>
+            <th>Ngày tạo</th>
+            <th>Số đơn hàng</th>
+            <th>Tổng thanh toán</th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.FullName</td>
+                <td>@item.Email</td>
+                <td>@item.CreatedDate.ToString("dd/MM/yyyy")</td>
+                <td>@item.TotalOrders</td>
+                <td>@string.Format("{0:N0} đ", item.TotalSpent)</td>
+                <td>
+                    <a asp-action="Details" asp-route-id="@item.CustomerID" class="btn btn-sm btn-info">Chi tiết</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

@@ -1,0 +1,87 @@
+﻿@model MobileShoppeWeb.Models.ViewModels.DashboardViewModel
+@{
+    ViewData["Title"] = "Trang chủ";
+}
+
+<div class="text-center mb-4">
+    <h2 class="fw-bold">WELCOME TO MOBILE SHOPPE</h2>
+</div>
+
+@if (User.Identity?.IsAuthenticated == true)
+{
+    if (User.IsInRole("Admin"))
+    {
+        <!-- Admin Dashboard -->
+        <div class="dashboard-cards mb-4 d-flex justify-content-center gap-4">
+            <div class="card p-3 text-center">
+                <h3>Doanh thu hôm nay</h3>
+                <p class="fw-bold text-success">
+                    @string.Format("{0:N0} đ", Model.RevenueToday)
+                </p>
+            </div>
+            <div class="card p-3 text-center">
+                <h3>Đơn hàng</h3>
+                <p class="fw-bold">@Model.Orders</p>
+            </div>
+            <div class="card p-3 text-center">
+                <h3>Tồn kho </h3>
+                <p class="fw-bold">@Model.LowStock</p>
+            </div>
+            <div class="card p-3 text-center">
+                <h3>Khách hàng</h3>
+                <p class="fw-bold">@Model.NewCustomers</p>
+            </div>
+        </div>
+
+        <h5 class="mb-3 text-center">Chọn chức năng bên dưới để bắt đầu làm việc:</h5>
+        <div class="function-cards d-flex justify-content-center gap-4">
+            <a class="func-card btn btn-outline-primary" asp-controller="Sales" asp-action="Create">
+                <i class="bi bi-bag-check"></i>
+                Bán hàng
+            </a>
+            <a class="func-card btn btn-outline-primary" asp-controller="Inventory" asp-action="Index">
+                <i class="bi bi-box-seam"></i>
+                Kiểm tra kho
+            </a>
+            <a class="func-card btn btn-outline-primary" asp-controller="Mobiles" asp-action="Index">
+                <i class="bi bi-phone"></i>
+                Điện thoại (IMEI)
+            </a>
+            <a class="func-card btn btn-outline-primary" asp-controller="Users" asp-action="Index">
+                <i class="bi bi-people"></i>
+                Nhân viên
+            </a>
+            <a class="func-card btn btn-outline-primary" asp-controller="Customers" asp-action="Index">
+                <i class="bi bi-person-lines-fill"></i>
+                Khách hàng
+            </a>
+        </div>
+    }
+    else if (User.IsInRole("Employee"))
+    {
+        <!-- Employee Dashboard -->
+        <h5 class="mb-3 text-center">Chọn chức năng bên dưới để bắt đầu làm việc:</h5>
+        <div class="function-cards d-flex justify-content-center gap-4">
+            <a class="func-card btn btn-outline-primary" asp-controller="Sales" asp-action="Create">
+                <i class="bi bi-bag-check"></i>
+                Bán hàng
+            </a>
+            <a class="func-card btn btn-outline-primary" asp-controller="Sales" asp-action="Index">
+                <i class="bi bi-receipt"></i>
+                Danh sách hoá đơn
+            </a>
+            <a class="func-card btn btn-outline-primary" asp-controller="Inventory" asp-action="Index">
+                <i class="bi bi-box-seam"></i>
+                Kiểm tra kho
+            </a>
+        </div>
+    }
+}
+else
+{
+    <div class="alert alert-info text-center">
+        <i class="bi bi-info-circle"></i>
+        Vui lòng <a asp-controller="Account" asp-action="Login">đăng nhập</a> để sử dụng các chức năng.
+    </div>
+}
+

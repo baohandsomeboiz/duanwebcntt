@@ -1,0 +1,42 @@
+﻿@model IEnumerable<MobileShoppeWeb.Models.StockTransaction>
+
+@{
+    ViewData["Title"] = "Tồn kho";
+}
+
+<h1>Tồn kho</h1>
+
+<p>
+    <a asp-action="Create" class="btn btn-primary">Nhập hàng mới</a>
+</p>
+<table class="table">
+    <thead>
+        <tr>
+            <th>Mã GD</th>
+            <th>Model</th>
+            <th>Hãng</th>
+            <th>Số lượng nhập</th>
+            <th>Số tiền</th>
+            <th>Ngày nhập</th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.TransID</td>
+                <td>@item.MobileModel?.ModelNum</td>
+                <td>@item.MobileModel?.Company?.CompName</td>
+                <td>@item.Quantity</td>
+                <td>@item.Amount.ToString("N0")</td>
+                <td>@item.Date.ToString("dd/MM/yyyy")</td>
+                <td>
+                    <a asp-action="Edit" asp-route-id="@item.TransID">Edit</a> |
+                    <a asp-action="Details" asp-route-id="@item.TransID">Details</a> |
+                    <a asp-action="Delete" asp-route-id="@item.TransID">Delete</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

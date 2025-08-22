@@ -1,0 +1,67 @@
+﻿@model IEnumerable<MobileShoppeWeb.Models.MobileModel>
+
+@{
+    ViewData["Title"] = "Danh sách mẫu điện thoại - Tồn kho";
+    // Lấy lại giá trị tìm kiếm từ query để hiển thị vào input
+    var q = Context.Request.Query["q"].ToString();
+}
+
+<h2 class="mb-3">@ViewData["Title"]</h2>
+
+<form method="get" class="row g-2 mb-3">
+    <div class="col-auto">
+        <input name="q"
+               value="@q"
+               class="form-control"
+               placeholder="Tìm mẫu hoặc công ty..." />
+    </div>
+    <div class="col-auto">
+        <button class="btn btn-primary">Tìm</button>
+    </div>
+    <div class="col-auto">
+        <a asp-action="Index" class="btn btn-outline-secondary">Tải lại</a>
+    </div>
+</form>
+
+@if (Model == null || !Model.Any())
+{
+    <div class="alert alert-info">
+        Chưa có mẫu điện thoại nào (hoặc không khớp từ khóa tìm kiếm).
+    </div>
+}
+else
+{
+    <table class="table table-striped align-middle">
+        <thead>
+            <tr>
+                <th style="width:1%">#</th>
+                <th>Số hiệu mẫu</th>
+                <th>Công ty</th>
+                <th style="width:12%">Số lượng tồn</th>
+                <th style="width:14%">Chi tiết</th>
+            </tr>
+        </thead>
+        <tbody>
+            @{
+                var idx = 0;
+            }
+            @foreach (var m in Model)
+            {
+                idx++;
+                <tr>
+                    <td>@idx</td>
+                    <td>@m.ModelNum</td>
+                    <td>@m.Company?.CompName</td>
+                    <td>@m.AvailableQty</td>
+                    <td>
+                        <a asp-action="Details"
+                           asp-route-id="@m.ModelID"
+                           class="btn btn-primary btn-sm">
+                            Xem điện thoại
+                        </a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
